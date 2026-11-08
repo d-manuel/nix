@@ -23,6 +23,10 @@
       fsType = "vfat";
       options = [ "fmask=0077" "dmask=0077" ];
     };
+		fileSystems."/mnt/games" = {
+			device = "/dev/disk/by-uuid/ab7c0c27-0173-4091-bac6-a22def6c6788";
+			fsType = "ext4";
+		};
 
   swapDevices =
     [ { device = "/dev/disk/by-uuid/b81a9e09-f272-449f-9f09-815787738b6c"; }

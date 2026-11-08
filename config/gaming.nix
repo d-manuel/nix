@@ -3,6 +3,7 @@
   users.users.manuel.packages = with pkgs; [
     lact
     prismlauncher
+		heroic
   ];
   programs.steam = {
     enable = true;

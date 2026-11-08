@@ -1,17 +1,18 @@
 # Nix Module for session and services and user management
-
-{config, pkgs,  ...}:
+{ config, pkgs, ... }:
 {
-  
-services.xserver = {  
-	enable = true;  
-	libinput.enable = true;  
-	displayManager.lightdm.enable = true;  
-	desktopManager = {  
-		cinnamon.enable = true;  
-	};  
-	displayManager.defaultSession = "cinnamon";  
-};
+
+  services.xserver = {
+    enable = true;
+    displayManager.lightdm.enable = true;
+    desktopManager = {
+      cinnamon.enable = true;
+    };
+  };
+  services = {
+    libinput.enable = true;
+    displayManager.defaultSession = "cinnamon";
+  };
 
   # Enable CUPS to print documents.
   services.printing.enable = true;
@@ -32,8 +33,6 @@ services.xserver = {
   fonts.packages = [
     pkgs.nerd-fonts.fira-code
   ];
-
-
 
   # Enable flakes
   nix.settings.experimental-features = [

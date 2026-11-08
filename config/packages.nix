@@ -1,5 +1,5 @@
-  {config, pkgs, ...}:
-  {
+{ config, pkgs, ... }:
+{
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
@@ -10,35 +10,63 @@
   # Install docker
   virtualisation.docker.enable = true;
 
+  programs.java.enable = true;
+  programs.fuse.enable = true;
+
+  programs.nh = {
+    enable = true;
+    clean.enable = true;
+    clean.extraArgs = "--keep-since 4d --keep 3";
+    flake = "/home/manuel/nix/"; # sets NH_OS_FLAKE variable for you
+  };
+
   # Define a user account. Don't forget to set a password with ‘passwd’.
-    users.users.manuel.packages = with pkgs; [
+  users.users.manuel.packages =
+    (with pkgs; [
+      alacritty
+      albert
       bat
-      brave
-      cryptomator
+      # brave # removed from repos. use flatpak now
+      # cryptomator under cinnamon only flatpak works
       celluloid
+      clang-tools
       fzf
       gcc
       gdu
-      gh #Github CLI
       gparted
+      keepassxc
       lazygit
       localsend
       neovim
+      nextcloud-client
       obsidian
+      pavucontrol
       pcloud
       ranger
       ripgrep
       teamspeak6-client
+      # ts-new
       tldr
       trash-cli
       tor-browser
       unzip
-      wezterm
+      vscode
       xclip
+      xdg-desktop-portal
+      xdg-desktop-portal-gtk
       yazi
       zellij
       zoxide
-    ];
+    ])
+    ++ (with pkgs; [
+      # Development
+      gh # Github CLI
+      opencode
+      codex
+      tmux
+			tree-sitter
+			lua-language-server
+    ]);
 
   # List packages installed in system profile. To search, run:
   # $ nix search wget
@@ -47,10 +75,9 @@
     vim
     htop
     wget
-    nixfmt-rfc-style
+    nixfmt
     python3
     #python3Packages.pip
   ];
 
 }
-
