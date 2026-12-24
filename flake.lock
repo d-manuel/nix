@@ -16,9 +16,26 @@
         "type": "github"
       }
     },
+    "nixpkgs-teamspeak": {
+      "locked": {
+        "lastModified": 1798123373,
+        "narHash": "sha256-pR0wlcFCfoPGzCFBwvyxdLe0RsU0QLVGD2wT8BBiDlk=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "6b2c683cf5044658738a84711497ed572fd77163",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "release-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "nixpkgs-teamspeak": "nixpkgs-teamspeak"
       }
     }
   },

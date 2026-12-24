@@ -44,7 +44,7 @@
       pcloud
       ranger
       ripgrep
-      # teamspeak6-client
+      teamspeak6-client
       # ts-new
       tldr
       trash-cli
