@@ -24,9 +24,9 @@
   users.users.manuel.packages =
     (with pkgs; [
       alacritty
-      albert
+      # albert
       bat
-      # brave # removed from repos. use flatpak now
+      brave # removed from repos. use flatpak now
       # cryptomator under cinnamon only flatpak works
       celluloid
       clang-tools
@@ -44,7 +44,7 @@
       pcloud
       ranger
       ripgrep
-      teamspeak6-client
+      # teamspeak6-client
       # ts-new
       tldr
       trash-cli
