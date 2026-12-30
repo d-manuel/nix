@@ -8,5 +8,6 @@
     ./config/system.nix
     ./config/session.nix
     ./config/gaming.nix
+    ./config/virtualisation.nix
   ];
 }
