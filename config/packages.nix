@@ -23,8 +23,6 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.manuel.packages =
     (with pkgs; [
-      alacritty
-      # albert
       bat
       brave # removed from repos. use flatpak now
       # cryptomator under cinnamon only flatpak works
@@ -33,6 +31,7 @@
       fzf
       gcc
       gdu
+			ghostty
       gparted
       keepassxc
       lazygit
@@ -42,6 +41,7 @@
       obsidian
       pavucontrol
       pcloud
+			proton-vpn
       ranger
       ripgrep
       teamspeak6-client
@@ -49,12 +49,14 @@
       tldr
       trash-cli
       tor-browser
+			tor
       unzip
       vscode
       xclip
       xdg-desktop-portal
       xdg-desktop-portal-gtk
       yazi
+      yt-dlp
       zellij
       zoxide
     ])
