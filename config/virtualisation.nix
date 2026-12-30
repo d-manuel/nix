@@ -1,4 +1,9 @@
 { pkgs, ... }: {
+  boot.kernelModules = [
+    "kvm"
+    "kvm_amd"
+  ];
+
   # KVM / QEMU / libvirt
   virtualisation.libvirtd = {
     enable = true;
@@ -18,7 +23,7 @@
   virtualisation.spiceUSBRedirection.enable = true;
 
   # User permissions
-  users.users.YOUR_USERNAME.extraGroups = [
+  users.users.manuel.extraGroups = [
     "libvirtd"
   ];
 }
