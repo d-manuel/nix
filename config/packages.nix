@@ -33,6 +33,7 @@
       gdu
 			ghostty
       gparted
+			handy
       keepassxc
       lazygit
       localsend
@@ -55,6 +56,7 @@
       xclip
       xdg-desktop-portal
       xdg-desktop-portal-gtk
+			xdotool
       yazi
       yt-dlp
       zellij
